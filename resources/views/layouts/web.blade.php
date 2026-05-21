@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="facebook-domain-verification" content="w3accpxdnl201kmcb1i2tt3uf5tms9" />
 
     <script type="application/ld+json">
     {

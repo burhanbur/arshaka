@@ -22,7 +22,7 @@
                 border-radius:14px;padding:1.4rem 1.6rem;
                 border:1px solid rgba(255,255,255,.6);
                 box-shadow:0 4px 24px rgba(0,0,0,.1);">
-        <span style="display:inline-block;background:rgba(196,132,42,.2);color:#E8A84C;
+        <span style="display:inline-block;background:rgba(196,132,42,.2);color:var(--primary);
                      border:1px solid rgba(196,132,42,.5);border-radius:20px;
                      font-size:.7rem;font-weight:600;letter-spacing:.08em;
                      padding:.25rem .8rem;text-transform:uppercase;margin-bottom:.9rem;">
@@ -30,7 +30,7 @@
         </span>
         <h1 style="font-size:clamp(1.3rem,2.5vw,1.9rem);color:var(--primary);line-height:1.25;margin-bottom:.7rem;">
             Empowering Business,<br>
-            <span style="color:var(--accent);">Connecting Indonesia.</span>
+            <span style="color:var(--primary);">Connecting Indonesia.</span>
         </h1>
         <p style="color:var(--text-dark);font-size:.82rem;margin-bottom:1.2rem;line-height:1.7;">
             Armada terawat, driver bersertifikasi, dan tracking digital real-time ke seluruh Indonesia.
