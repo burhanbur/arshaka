@@ -65,8 +65,15 @@
     </div>
 </section>
 
+{{-- ===== FOUNDER ===== --}}
+@include('web.partials.founder', [
+    'sectionClass'  => 'section section-light',
+    'reverse'       => true,
+    'showAboutLink' => false,
+])
+
 {{-- ===== SUPPORT ARMADA ===== --}}
-<section class="section section-light">
+<section class="section">
     <div class="container">
         <div class="text-center mb-5" data-aos="fade-up">
             <h2 class="section-title">Support Armada</h2>
@@ -85,7 +92,7 @@
             <div class="col-md-4" data-aos="fade-up" data-aos-delay="{{ $i * 100 }}">
                 <div style="background:#fff;border-radius:12px;padding:2rem 1.8rem;height:100%;
                             text-align:center;box-shadow:0 4px 20px rgba(0,0,0,.06);
-                            border-bottom:3px solid var(--accent);">
+                            border:1px solid var(--border-color);border-bottom:3px solid var(--accent);">
                     <div style="width:60px;height:60px;background:rgba(192,57,43,.1);border-radius:50%;
                                 display:flex;align-items:center;justify-content:center;
                                 color:var(--accent);font-size:1.4rem;margin:0 auto 1.2rem;">
@@ -101,7 +108,7 @@
 </section>
 
 {{-- ===== VISION & MISSION ===== --}}
-<section id="vision-mission" class="section">
+<section id="vision-mission" class="section section-light">
     <div class="container">
         <div class="text-center mb-5" data-aos="fade-up">
             <h2 class="section-title">Visi &amp; Misi</h2>

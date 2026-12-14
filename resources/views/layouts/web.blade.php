@@ -268,6 +268,121 @@
         .blog-card .card-title { font-size: 1rem; color: var(--primary); line-height: 1.45; }
         .blog-card .card-date  { font-size: .82rem; color: var(--text-muted); margin-top: auto; padding-top: .8rem; }
 
+        /* ===== FOUNDER SECTION ===== */
+        .founder-photo-wrap {
+            position: relative;
+            max-width: 390px;
+            margin: 0 auto;
+            padding: 0 14px 14px 0;
+        }
+        .founder-photo-accent {
+            position: absolute;
+            top: 16px;
+            left: 16px;
+            right: 0;
+            bottom: 0;
+            border: 2px solid var(--accent);
+            border-radius: 16px;
+            opacity: .45;
+            z-index: 0;
+        }
+        .founder-photo-frame {
+            position: relative;
+            z-index: 1;
+            border-radius: 14px;
+            overflow: hidden;
+            aspect-ratio: 3 / 4;
+            background: var(--primary);
+            box-shadow: 0 20px 48px rgba(61, 31, 12, .16);
+        }
+        .founder-photo-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center 75%;
+            display: block;
+            transition: transform .5s ease;
+        }
+        .founder-photo-frame:hover img {
+            transform: scale(1.03);
+        }
+        .founder-badge {
+            display: inline-block;
+            background: rgba(196, 132, 42, .14);
+            color: var(--accent-dark);
+            border-radius: 4px;
+            font-size: .78rem;
+            font-weight: 700;
+            letter-spacing: .1em;
+            text-transform: uppercase;
+            padding: .35rem .9rem;
+            margin-bottom: .9rem;
+        }
+        .founder-role {
+            color: var(--accent);
+            font-weight: 600;
+            font-size: .98rem;
+            margin-bottom: 1rem;
+        }
+        .founder-quote {
+            position: relative;
+            background: #fff;
+            border-left: 4px solid var(--accent);
+            border-radius: 0 10px 10px 0;
+            padding: 1.35rem 1.5rem 1.35rem 1.6rem;
+            margin: 0 0 1.5rem;
+            box-shadow: 0 6px 24px rgba(61, 31, 12, .06);
+        }
+        .section:not(.section-light) .founder-quote {
+            background: var(--light-bg);
+            box-shadow: none;
+        }
+        .founder-quote-icon {
+            color: var(--accent);
+            opacity: .35;
+            font-size: 1.35rem;
+            margin-bottom: .45rem;
+            display: block;
+        }
+        .founder-quote p {
+            font-size: 1.02rem;
+            font-style: italic;
+            color: var(--primary);
+            line-height: 1.75;
+            margin: 0;
+            font-weight: 500;
+        }
+        .founder-bio {
+            color: var(--text-muted);
+            font-size: .96rem;
+            line-height: 1.85;
+            margin-bottom: 1.8rem;
+        }
+        .founder-footer {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1.2rem;
+            padding-top: 1.25rem;
+            border-top: 1px solid var(--border-color);
+        }
+        .founder-signature {
+            border-left: 3px solid var(--primary);
+            padding-left: .9rem;
+        }
+        .founder-signature-name {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 700;
+            font-size: 1.02rem;
+            color: var(--primary);
+            line-height: 1.3;
+        }
+        .founder-signature-title {
+            font-size: .84rem;
+            color: var(--text-muted);
+        }
+
         /* ===== FOOTER ===== */
         #mainFooter {
             background: var(--primary);

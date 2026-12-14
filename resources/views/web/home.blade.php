@@ -317,6 +317,15 @@
 </section>
 
 {{-- ============================================================
+     FOUNDER
+============================================================ --}}
+@include('web.partials.founder', [
+    'sectionClass'  => 'section',
+    'reverse'       => false,
+    'showAboutLink' => true,
+])
+
+{{-- ============================================================
      COVERAGE MAP BANNER
 ============================================================ --}}
 <section id="coverage" class="section section-dark text-center">
